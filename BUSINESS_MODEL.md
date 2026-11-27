@@ -1,50 +1,54 @@
-# RELAY business model for ENT 101
+# ROTATE business model for ENT 101
 
-Founder: Ryan White. Status: concept and validation prototype, not a live rental business.
+Founder: **Bella Ximenes**. Co-founder: **Ryan White**. Status: concept and customer-validation prototype, not a live clothing rental business.
 
-## Customer and promise
+## Customer and offer
 
-The initial customer is a man aged roughly 18 to 30 who wants better outfits for school, dates, early career events, and weekends, but dislikes buying clothes he may wear only a few times. RELAY offers one three-piece rotation per month with a simple style and size profile. He wears the pieces, sends them back with a prepaid label, or purchases an item at a buyout price disclosed before shipment. No socks or underwear would be rented.
+ROTATE targets men roughly 18–35, starting with students and young professionals who want more outfit variety without buying every new look. A customer chooses style preferences, receives a monthly rotation at home, wears it, and returns it. Each piece would have a separately disclosed optional purchase price. The first test should focus on everyday, smart casual, and streetwear basics; formal and athletic categories require different cleaning, fit, and inventory economics and should be tested separately.
 
-This category is already served: Rent with Thred advertises three items for $89/month and five for $139/month, while Taelor uses styling and rental with an option to buy. RELAY's proposed focus is the first-job and campus transition, simple outfits, transparent buyout pricing, and a tightly controlled pilot. Those are positioning choices to validate, not established advantages.
+| Proposed plan | Monthly fee | Planning assumption for one shipment |
+| --- | ---: | --- |
+| Starter | $49 | 1 piece |
+| Plus | $89 | 3 pieces |
+| Premium | $139 | 5 pieces |
 
-## Pilot offer and rules to test
+These item counts and terms are **design proposals**, not finalized terms or customer-validated promises. The website does not accept payment, collect profile data, or indicate live inventory. Buyouts, special occasion rentals, and brand partnerships are possible future revenue streams, excluded from the base case until tested.
 
-- One box of three pieces for **$99/month**, one shipment per billing cycle.
-- Return all items with a prepaid label; standard cleaning after return is included.
-- Show each item's optional buyout price before it ships. A kept item is charged separately and does not need to be returned.
-- Offer a clear pause/cancel cutoff before the next billing cycle. Test a seven-day return window after the rental month, with reminders and a published late/loss policy before launch.
-- Start in a limited Utah service area to control transit, returns, cleaning, and fit exchanges. Do not take payments until operations, policies, garment supply, and insurance are arranged.
+## Positioning and competitive reality
+
+Rent with Thred publicly advertises 3 pieces for $89/month and 5 pieces for $139/month. Taelor is another styled men's rental service with an option to purchase. ROTATE's posted Plus and Premium prices therefore match an existing competitor at the same proposed item counts. Convenience, styling, fit, and return experience are **hypotheses to test**, not proven competitive advantages. The $49 Starter may lower trial friction, but it has very thin modeled contribution after round-trip shipping.
 
 ## Illustrative monthly unit economics
 
-These are planning assumptions, **not supplier quotes or validated results**. The pilot must replace every line with actual invoices and wear-life data.
+Every figure below is an **assumption**, not a supplier quote or actual result. One shipment per month, a $45 average acquisition cost per garment, and nine rental cycles per garment yield a $5 garment-wear allocation per item. Buyout revenue is excluded because a sold garment must be replaced.
 
-| Per subscriber, one three-piece rotation | Assumption |
-| --- | ---: |
-| Membership revenue | $99 |
-| Outbound and prepaid return postage | ($22) |
-| Cleaning and inspection | ($12) |
-| Pick, pack, and customer service labor | ($8) |
-| Payment processing and packaging | ($6) |
-| Garment cost allocated across wears | ($15) |
-| Damage, loss, and replacement reserve | ($5) |
-| **Contribution before fixed costs and acquisition** | **$31** |
+| Per subscriber per month | Starter (1) | Plus (3) | Premium (5) |
+| --- | ---: | ---: | ---: |
+| Membership revenue | $49 | $89 | $139 |
+| Outbound and return postage | ($22) | ($22) | ($26) |
+| Cleaning and inspection | ($4) | ($12) | ($20) |
+| Pick, pack, service labor | ($7) | ($8) | ($12) |
+| Processing and packaging | ($4) | ($6) | ($8) |
+| Garment wear allocation | ($5) | ($15) | ($25) |
+| Damage and loss reserve | ($3) | ($5) | ($8) |
+| **Contribution before fixed costs and acquisition** | **$4** | **$21** | **$40** |
 
-The $15 garment allocation assumes three items acquired at an average **$45 each** and used **nine rental cycles** ($135 / 9). Faster wear, failed fit, or more expensive pieces reduce contribution. If a garment lasts only six cycles, the allocation rises to $22.50 and contribution falls to $23.50. Actual cash for inventory is spent before these costs are recovered.
+If the mix is 20% Starter, 50% Plus, and 30% Premium, the average modeled contribution is **$23.30/member/month**. At **$3,500/month** in fixed costs, break-even is about **151 active members** (rounding $3,500 / $23.30 up). At 150 members, modeled membership revenue is **$14,400/month** ($1,470 Starter + $6,675 Plus + $6,255 Premium), contribution is **$3,495**, and the business is approximately **$5 short** of fixed-cost break-even, before taxes, marketing, exchanges, and unmodeled overhead. This is fragile.
 
-At **$3,500/month** in fixed overhead, including a modest founder draw and software/storage, the model breaks even at **113 active subscribers** (rounded up from $3,500 / $31). At 150 subscribers, monthly membership revenue is $14,850 and modeled contribution after fixed costs is **$1,150**, before tax and any unmodeled expenses. A $45 customer acquisition cost requires about **1.5 paid months** of $31 contribution to recover; churn can erase this margin. Buyouts are excluded from the base case because a sold item must be replaced.
+The garment-life assumption is particularly optimistic. At six cycles, wear allocation becomes $7.50/$22.50/$37.50 for the three plans. Contributions fall to **$1.50/$13.50/$27.50**, average **$15.30**, and break-even rises to about **229 members** at the same mix. A $45 customer acquisition cost would take about **1.9 paid months** to recover at the nine-cycle mix, and about **2.9 months** at six cycles, before fixed costs. Churn or extra fit shipments can erase the margin. A $49 delivered Starter is especially exposed; the team should test a different fulfillment method or price if real shipping quotes exceed the assumption.
 
-At 150 subscribers, three pieces each plus a 20% inventory buffer means about **540 garments**, or **$24,300** at $45 per item. A 20-person pilot needs roughly 72 garments, costing **$3,240** before cleaning, supplies, and working cash. Do not scale until the pilot measures actual retention, fit exchanges, cleaning, shipping, damage, and willingness to pay.
+At 150 members, the assumed mix requires **480 garments in use** (30 Starter + 225 Plus + 225 Premium). A simple 20% buffer gives **576 garments**, costing **$25,920** at $45 each before size and style variety, cleaning setup, storage, and working cash. A 20-person pilot at the same mix needs about 64 pieces in use and roughly 77 with a 20% buffer, about **$3,465** in inventory. Real size/fit variety may require substantially more.
 
-## Validation before the class report
+## Validation and next stage
 
-The assignment asks for notes from **10 real people**. Do not treat this website or hypothetical pricing as their responses. Record each person's age range, clothing habits, reaction to renting worn clothing, style and fit concerns, preferred number of pieces, reaction to $99, expected keep price, and what would stop them from subscribing. Ask open questions before revealing the concept, and include objections. Then decide whether to keep, change, or stop the offer based on what they actually say.
+Bella will validate the offer with potential customers. Record each person's actual clothing habits, style goals, reaction to renting worn clothes, fit concerns, price reaction to each tier, expected buyout price, and willingness to start a paid pilot. Ask open questions before showing the plans. Count a concrete paid pilot commitment separately from a compliment. Obtain shipping, cleaning, garment sourcing, insurance, and damage-policy quotes before charging customers.
+
+The environmental case must also be measured. Shared garment use can reduce unused purchases, but shipping and cleaning add impacts; the website does not claim a measured sustainability benefit.
 
 ## Research basis
 
-- [Rent with Thred membership](https://rentwiththred.com/) lists three items for $89/month or five for $139/month.
+- [Rent with Thred](https://rentwiththred.com/) lists 3 pieces for $89/month and 5 for $139/month.
 - [Taelor](https://taelor.style/) describes styled menswear rental and an optional purchase path.
-- [Digital platforms in fashion rental: a business model analysis](https://www.sciencedirect.com/org/science/article/pii/S1361202621000375) identifies inventory, cleaning, delivery, and platform operations as material costs; its case studies reported roughly five or six rentals per item on average, which makes the nine-cycle assumption a key test.
-- [USPS Ground Advantage](https://www.usps.com/ship/ground-advantage.htm) confirms package pricing depends on weight, dimensions, and service, so the $22 round-trip shipping line needs actual zone/weight quotes.
-
+- [Fashion rental business-model analysis](https://www.sciencedirect.com/org/science/article/pii/S1361202621000375) discusses inventory, cleaning, delivery, and reuse; its case studies reported about five to six rentals per item, underscoring the sensitivity of nine-cycle planning.
+- [USPS Ground Advantage](https://www.usps.com/ship/ground-advantage.htm) states package pricing varies by weight and dimensions. The shipping figures above need actual route and package quotes.
+- [Unsplash License](https://unsplash.com/license) permits use of free photos for this concept site. The photographs are editorial inspiration, not available inventory or partner endorsements.
