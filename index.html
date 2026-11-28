@@ -65,8 +65,8 @@
       ],
       bottom:[
         {name:'The easy denim',detail:'A reliable base',img:photo('photo-1714729382668-7bc3bb261662')},
-        {name:'The tailored trouser',detail:'A cleaner line',img:photo('photo-1770404295179-20767296ad2d')},
-        {name:'The color rotation',detail:'Denim and neutral options',img:photo('photo-1634564235572-cd6f37694266')},
+        {name:'The tailored trouser',detail:'A cleaner line',img:photo('photo-1634564235572-cd6f37694266')},
+        {name:'The denim rotation',detail:'Different washes, same versatility',img:photo('photo-1681510322768-525c09313d7f')},
         {name:'The performance short',detail:'Active-day inspiration',img:photo('photo-1623285512357-ff3b9a7579ea')}
       ]
     };
@@ -77,6 +77,14 @@
       work:{title:'Work',copy:'Sharp enough for a first impression.',pick:{top:1,layer:1,bottom:1}},
       active:{title:'Active',copy:'A rotation for movement and off-duty hours.',pick:{top:3,layer:3,bottom:3}},
       formal:{title:'Formal',copy:'Show up ready for the big moment.',pick:{top:1,layer:1,bottom:1}}
+    };
+    const choices={
+      casual:{top:[0,1,2],layer:[0,2,1],bottom:[0,1,2]},
+      date:{top:[2,1,0],layer:[1,0,2],bottom:[1,0,2]},
+      street:{top:[0,2,1],layer:[2,0,1],bottom:[2,0,1]},
+      work:{top:[1,2,0],layer:[1,0,2],bottom:[1,0,2]},
+      active:{top:[3,0],layer:[3,0],bottom:[3,0]},
+      formal:{top:[1,2],layer:[1,0],bottom:[1,2]}
     };
     let vibe='casual'; let selected={...vibes.casual.pick};
     function render(){
@@ -92,8 +100,8 @@
       document.querySelectorAll('[data-vibe]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.vibe===vibe)));
     }
     document.querySelectorAll('[data-vibe]').forEach(b=>b.addEventListener('click',()=>{vibe=b.dataset.vibe;selected={...vibes[vibe].pick};render()}));
-    document.querySelectorAll('[data-swap]').forEach(b=>b.addEventListener('click',()=>{const slot=b.dataset.swap;selected[slot]=(selected[slot]+1)%items[slot].length;render()}));
-    document.getElementById('surprise').addEventListener('click',()=>{for(const slot of ['top','layer','bottom']) selected[slot]=Math.floor(Math.random()*items[slot].length);render()});
+    document.querySelectorAll('[data-swap]').forEach(b=>b.addEventListener('click',()=>{const slot=b.dataset.swap;const options=choices[vibe][slot];selected[slot]=options[(options.indexOf(selected[slot])+1)%options.length];render()}));
+    document.getElementById('surprise').addEventListener('click',()=>{const moods=Object.keys(vibes);vibe=moods[Math.floor(Math.random()*moods.length)];for(const slot of ['top','layer','bottom']){const options=choices[vibe][slot];selected[slot]=options[Math.floor(Math.random()*options.length)]}render()});
     render();
   </script>
 </body>
